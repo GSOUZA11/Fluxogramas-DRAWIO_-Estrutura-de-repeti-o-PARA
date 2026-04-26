@@ -1,0 +1,100 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" version="29.6.4">
+  <diagram name="Página-1" id="FLE-66nL0kfyYwLxOCzF">
+    <mxGraphModel dx="1426" dy="785" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wH97L8we0CSdgFvt2FaT-6" edge="1" parent="1" source="wH97L8we0CSdgFvt2FaT-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="wH97L8we0CSdgFvt2FaT-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="INICIO" vertex="1">
+          <mxGeometry height="80" width="120" x="354" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-2" parent="1" style="shape=manualInput;whiteSpace=wrap;html=1;" value="LEIA O VALOR QUE O USUARIO DIGITAR E ARMAZENE A CONSTANTE NA VARIAVEL N" vertex="1">
+          <mxGeometry height="120" width="160" x="334" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-9" edge="1" parent="1" source="wH97L8we0CSdgFvt2FaT-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="wH97L8we0CSdgFvt2FaT-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="CRIE UMA VARIAVEL COM NOME CONTADOR QUE INICIA COM O VALOR 1" vertex="1">
+          <mxGeometry height="90" width="140" x="100" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-7" edge="1" parent="1" source="wH97L8we0CSdgFvt2FaT-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="wH97L8we0CSdgFvt2FaT-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-4" parent="1" style="shape=display;whiteSpace=wrap;html=1;" value="IMPRIMA A CONTANTE &quot;DIGITE UM NUMERO&quot;" vertex="1">
+          <mxGeometry height="40" width="320" x="254" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-11" edge="1" parent="1" source="wH97L8we0CSdgFvt2FaT-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="wH97L8we0CSdgFvt2FaT-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-12" connectable="0" parent="wH97L8we0CSdgFvt2FaT-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="FAÇA" vertex="1">
+          <mxGeometry relative="1" x="-0.1429" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-5" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="ENQUANTO A VARIAVEL&amp;nbsp;&lt;div&gt;CONTADOR FOR MENOR OU IGUAL A CONSTANTE N&lt;/div&gt;" vertex="1">
+          <mxGeometry height="190" width="190" x="304" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-8" edge="1" parent="1" source="wH97L8we0CSdgFvt2FaT-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.457;entryY=-0.044;entryDx=0;entryDy=0;entryPerimeter=0;" target="wH97L8we0CSdgFvt2FaT-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-19" edge="1" parent="1" source="wH97L8we0CSdgFvt2FaT-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="wH97L8we0CSdgFvt2FaT-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-10" parent="1" style="shape=display;whiteSpace=wrap;html=1;" value="IMPRIMA O VALOR DA VARIAVEL CONTADOR" vertex="1">
+          <mxGeometry height="40" width="320" x="239" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-14" edge="1" parent="1" source="wH97L8we0CSdgFvt2FaT-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.408;entryY=1.013;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="756" y="390" />
+            </Array>
+            <mxPoint x="755.96" y="281.03999999999996" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-16" connectable="0" parent="wH97L8we0CSdgFvt2FaT-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="FIMPARA" vertex="1">
+          <mxGeometry relative="1" x="0.1889" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="FIM" vertex="1">
+          <mxGeometry height="80" width="120" x="700" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-18" edge="1" parent="1" source="wH97L8we0CSdgFvt2FaT-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="wH97L8we0CSdgFvt2FaT-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="CONTADOR RECEBE O VALOR DE CONTADOR MAIS 1" vertex="1">
+          <mxGeometry height="70" width="140" x="590" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="PARA&amp;nbsp; CONTADOR QUE INICIA&amp;nbsp; COM O VALOR 1 ATÉ N PASSO 1 CADA NOVO CICLO" vertex="1">
+          <mxGeometry height="30" width="500" x="180" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-21" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;dashed=1;dashPattern=1 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="90" y="350" as="sourcePoint" />
+            <mxPoint x="790" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-22" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;dashed=1;dashPattern=1 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="90" y="590" as="sourcePoint" />
+            <mxPoint x="90" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-23" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;dashed=1;dashPattern=1 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="90" y="590" as="sourcePoint" />
+            <mxPoint x="790" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wH97L8we0CSdgFvt2FaT-24" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;dashed=1;dashPattern=1 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="790" y="590" as="sourcePoint" />
+            <mxPoint x="790" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,124 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" version="29.6.4">
+  <diagram name="Página-1" id="Pf2OainK6t5OeJTZTiyN">
+    <mxGraphModel dx="1426" dy="785" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="rhngLdgY0nZG5O0pco2e-3" edge="1" parent="1" source="rhngLdgY0nZG5O0pco2e-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rhngLdgY0nZG5O0pco2e-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="INICIO" vertex="1">
+          <mxGeometry height="80" width="120" x="130" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-30" edge="1" parent="1" source="rhngLdgY0nZG5O0pco2e-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rhngLdgY0nZG5O0pco2e-29" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="CRIE UMA VARIAVEL&lt;div&gt;&amp;nbsp;I QUE INICIA COM 1&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="130" x="125" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-7" edge="1" parent="1" source="rhngLdgY0nZG5O0pco2e-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rhngLdgY0nZG5O0pco2e-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-26" connectable="0" parent="rhngLdgY0nZG5O0pco2e-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="FAÇA" vertex="1">
+          <mxGeometry relative="1" x="-0.45" y="-2" as="geometry">
+            <mxPoint y="30" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-19" edge="1" parent="1" source="rhngLdgY0nZG5O0pco2e-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="rhngLdgY0nZG5O0pco2e-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-28" connectable="0" parent="rhngLdgY0nZG5O0pco2e-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="FIMPARA" vertex="1">
+          <mxGeometry relative="1" x="0.0267" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-4" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="ENQUANTO A VARIAVEL FOR&amp;nbsp;&amp;nbsp;&lt;div&gt;I ≤ 100?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="145" width="140" x="330" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-9" edge="1" parent="1" source="rhngLdgY0nZG5O0pco2e-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rhngLdgY0nZG5O0pco2e-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-6" parent="1" style="shape=display;whiteSpace=wrap;html=1;" value="IMPRIMA &quot; DIGITE O PREÇO&lt;div&gt;&amp;nbsp;DO PRODUTO I DE 100&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="330" x="235" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-11" edge="1" parent="1" source="rhngLdgY0nZG5O0pco2e-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rhngLdgY0nZG5O0pco2e-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-8" parent="1" style="shape=manualInput;whiteSpace=wrap;html=1;" value="LEIA O VALOR E ARMAZENE NA VARIAVEL PREÇO" vertex="1">
+          <mxGeometry height="140" width="110" x="345" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-15" edge="1" parent="1" source="rhngLdgY0nZG5O0pco2e-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rhngLdgY0nZG5O0pco2e-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="SOMA VAI RECEBER SOMA + PREÇO" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-14" edge="1" parent="1" source="rhngLdgY0nZG5O0pco2e-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="rhngLdgY0nZG5O0pco2e-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="190" y="523" />
+              <mxPoint x="300" y="523" />
+            </Array>
+            <mxPoint x="320" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-17" connectable="0" parent="rhngLdgY0nZG5O0pco2e-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="NÃO" vertex="1">
+          <mxGeometry relative="1" x="0.7631" y="4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="I RECEBE&lt;div&gt;&amp;nbsp;O VALOR DE I + 1&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="150" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-22" edge="1" parent="1" source="rhngLdgY0nZG5O0pco2e-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rhngLdgY0nZG5O0pco2e-21" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="MEDIA RECEBE SOMA / 100" vertex="1">
+          <mxGeometry height="60" width="120" x="770" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-24" edge="1" parent="1" source="rhngLdgY0nZG5O0pco2e-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rhngLdgY0nZG5O0pco2e-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-21" parent="1" style="shape=display;whiteSpace=wrap;html=1;" value="IMPRIMA &quot; MÉDIA DE PREÇOS = &quot;, MEDIA" vertex="1">
+          <mxGeometry height="40" width="292.5" x="683.75" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-23" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="FIM" vertex="1">
+          <mxGeometry height="80" width="120" x="770" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-31" edge="1" parent="1" source="rhngLdgY0nZG5O0pco2e-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="rhngLdgY0nZG5O0pco2e-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="SOMA QUE INICIA COM 0" vertex="1">
+          <mxGeometry height="70" width="130" x="125" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="PARA I QUE INICIA COM 1 ATÉ 100 PASSO 1 A CADA NOVO CICLO" vertex="1">
+          <mxGeometry height="30" width="510" x="125" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-33" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;dashed=1;dashPattern=1 2;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="90" y="190" as="sourcePoint" />
+            <mxPoint x="670" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-34" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;dashed=1;dashPattern=1 2;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="90" y="970" as="sourcePoint" />
+            <mxPoint x="90" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-36" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;dashed=1;dashPattern=1 2;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="90" y="970" as="sourcePoint" />
+            <mxPoint x="670" y="970" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rhngLdgY0nZG5O0pco2e-37" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;dashed=1;dashPattern=1 2;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="670" y="970" as="sourcePoint" />
+            <mxPoint x="670" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

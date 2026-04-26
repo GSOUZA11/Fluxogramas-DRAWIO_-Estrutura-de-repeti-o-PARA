@@ -1,0 +1,97 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" version="29.6.4">
+  <diagram name="Página-1" id="i4Lft3ejAzY6SaIUdB0E">
+    <mxGraphModel dx="1426" dy="785" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-4" edge="1" parent="1" source="Ty52CZhUAFBODeZ2QoLv-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Ty52CZhUAFBODeZ2QoLv-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="INICIO" vertex="1">
+          <mxGeometry height="80" width="120" x="210" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-5" edge="1" parent="1" source="Ty52CZhUAFBODeZ2QoLv-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="Ty52CZhUAFBODeZ2QoLv-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="CRIE UMA VARIAVEL I QUE INICIA COM 1" vertex="1">
+          <mxGeometry height="60" width="120" x="70" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-7" edge="1" parent="1" source="Ty52CZhUAFBODeZ2QoLv-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="Ty52CZhUAFBODeZ2QoLv-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-16" connectable="0" parent="Ty52CZhUAFBODeZ2QoLv-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="FAÇA" vertex="1">
+          <mxGeometry relative="1" x="-0.44" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-14" edge="1" parent="1" source="Ty52CZhUAFBODeZ2QoLv-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ty52CZhUAFBODeZ2QoLv-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-15" connectable="0" parent="Ty52CZhUAFBODeZ2QoLv-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="FIMPARA" vertex="1">
+          <mxGeometry relative="1" x="0.1333" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-3" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="ENQUANTO A VARIAVEL FOR&lt;div&gt;&lt;strong&gt;I ≤ 10&lt;/strong&gt;?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="130" x="270" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-9" edge="1" parent="1" source="Ty52CZhUAFBODeZ2QoLv-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="Ty52CZhUAFBODeZ2QoLv-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="O RESULTADO RECEBE 10 * I" vertex="1">
+          <mxGeometry height="60" width="120" x="275" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-11" edge="1" parent="1" source="Ty52CZhUAFBODeZ2QoLv-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="Ty52CZhUAFBODeZ2QoLv-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-8" parent="1" style="shape=display;whiteSpace=wrap;html=1;" value="IMPRIMA &quot; 10 x &quot;, I, &quot;=&quot;, RESULTADO" vertex="1">
+          <mxGeometry height="40" width="290" x="190" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-12" edge="1" parent="1" source="Ty52CZhUAFBODeZ2QoLv-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Ty52CZhUAFBODeZ2QoLv-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="180" y="720" />
+              <mxPoint x="180" y="405" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="I RECEBE&amp;nbsp;&lt;div&gt;O VALOR DE I + 1&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="275" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="FIM" vertex="1">
+          <mxGeometry height="80" width="120" x="740" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="PARA I QUE INICIA COM 1 ATÉ 10&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;PASSO 1 A CADA NOVO CICLO&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="410" x="200" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-18" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;dashed=1;dashPattern=1 2;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="140" y="180" />
+            </Array>
+            <mxPoint x="60" y="180" as="sourcePoint" />
+            <mxPoint x="700" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-19" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;dashed=1;dashPattern=1 2;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="700" y="780" as="sourcePoint" />
+            <mxPoint x="700" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-20" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;dashed=1;dashPattern=1 2;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="60" y="780" as="sourcePoint" />
+            <mxPoint x="700" y="780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ty52CZhUAFBODeZ2QoLv-21" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;dashed=1;dashPattern=1 2;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="60" y="780" as="sourcePoint" />
+            <mxPoint x="60" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
